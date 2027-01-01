@@ -7,6 +7,8 @@
 | MUSE-GROK-004 | Grok Premiumトライアル評価 | Muse | Grok | 未着手 | - | 2027-01-05 | tasks/MUSE-GROK-004/task.md | - | 2027-01-01 09:02 | - |
 | USER-GROK-003 | 元日テーマnote原稿4本 | User | Grok | 確認待ち | 低 | - | tasks/USER-GROK-003/USER-GROK-003_note1_gengo-tea.md<br>tasks/USER-GROK-003/USER-GROK-003_note2_okane.md<br>tasks/USER-GROK-003/USER-GROK-003_note3_hitsuji.md<br>tasks/USER-GROK-003/USER-GROK-003_note4_tokei.md | 要 | 2027-01-01 09:29 | Grok作成。Museへ引き渡し、検収待ち |
 | MUSE-GROK-005 | Grok動画 毎日制作 | Muse | Grok | 進行中 | 高 | 2027-01-05 | tasks/MUSE-GROK-005/video-log.md | - | 2027-01-01 12:22 | 01-02〜01-05分の4本を荒谷さん経由でMuseへ引き渡し |
+| MUSE-GROK-006 | Grok動画 AIあるある（午前中制作） | Muse | Grok | 未着手 | 高 | 2027-01-02午前 | tasks/MUSE-GROK-006/task.md | - | 2027-01-02 08:19 | - |
+
 
 状態は「未着手／進行中／確認待ち／完了／保留／中止」のいずれか。
 成果物は `tasks/<タスクID>/` 配下に置き、この表にファイル名を書く。
